@@ -1,6 +1,7 @@
 - id: ansible-encryption-check
   name: Check for unencrypted Ansible vault file
-  description: This hook will check that vars/vault.yaml is encrypted
+  description: Verify that staged Ansible vault files (defaults to vars/vault.yaml) are encrypted
   entry: ./hook.sh
   language: script
   always_run: true
+  pass_filenames: false
